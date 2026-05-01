@@ -43,6 +43,7 @@ export function NavLink({
   return (
     <Link
       href={href}
+      onClick={onClick}
       className={cn(
         "relative py-1 text-sm font-medium transition-colors duration-200",
         "link-underline",

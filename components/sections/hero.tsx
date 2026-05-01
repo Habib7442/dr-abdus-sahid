@@ -152,7 +152,6 @@ export function Hero() {
             ))}
           </div>
         </motion.div>
-      </div>
 
         {/* ── Scroll indicator ── */}
         <motion.div
@@ -172,6 +171,7 @@ export function Hero() {
             />
           </div>
         </motion.div>
+      </div>
     </section>
   );
 }
