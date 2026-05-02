@@ -46,7 +46,7 @@ export function Footer() {
                     alt={social.label}
                     width={18}
                     height={18}
-                    className="opacity-60 grayscale transition-all group-hover:opacity-100 group-hover:grayscale-0"
+                    className="transition-all duration-300 group-hover:scale-110"
                   />
                 </a>
               ))}
