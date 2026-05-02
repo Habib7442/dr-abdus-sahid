@@ -1,7 +1,7 @@
 "use client";
 
 import { motion } from "motion/react";
-import { Plus } from "@phosphor-icons/react";
+import { PlusIcon } from "@phosphor-icons/react";
 
 const focusAreas = [
   {
@@ -67,7 +67,7 @@ export function ClinicalFocus() {
                 <span className="font-display text-3xl italic text-accent/40 group-hover:text-primary/60 transition-colors duration-500">
                   {area.id}
                 </span>
-                <Plus
+                <PlusIcon
                   size={24}
                   className="text-border group-hover:text-primary group-hover:rotate-90 transition-all duration-500"
                 />
