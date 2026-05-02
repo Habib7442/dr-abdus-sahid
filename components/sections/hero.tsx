@@ -12,9 +12,9 @@ export function Hero() {
       id="hero"
       className="relative min-h-dvh flex items-center overflow-hidden"
     >
-      {/* ── Background subtle texture ── */}
+      {/* ── Background subtle texture (Performance optimized) ── */}
       <div className="absolute inset-0 bg-background" aria-hidden="true">
-        <div className="absolute inset-0 opacity-[0.03] dark:opacity-[0.05] bg-[url('data:image/svg+xml;charset=utf-8,%3Csvg%20viewBox%3D%220%200%20200%20200%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%3Cfilter%20id%3D%22f%22%3E%3CfeTurbulence%20type%3D%22fractalNoise%22%20baseFrequency%3D%220.65%22%20numOctaves%3D%223%22%20stitchTiles%3D%22stitch%22%2F%3E%3C%2Ffilter%3E%3Crect%20width%3D%22100%25%22%20height%3D%22100%25%22%20filter%3D%22url(%23f)%22%2F%3E%3C%2Fsvg%3E')]" />
+        <div className="absolute inset-0 opacity-[0.02] dark:opacity-[0.04] bg-noise pointer-events-none" />
       </div>
 
       <div className="relative mx-auto max-w-7xl w-full container-px">
@@ -37,7 +37,11 @@ export function Hero() {
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6, delay: 0.2 }}
               className="font-display font-light leading-[1.08] tracking-tight text-foreground"
-              style={{ fontSize: "var(--text-7xl)", letterSpacing: "-0.025em" }}
+              style={{
+                fontSize: "var(--text-7xl)",
+                letterSpacing: "-0.025em",
+                willChange: "transform, opacity",
+              }}
             >
               Classical homeopathy.{" "}
               <span className="text-primary">Eleven years.</span>{" "}
@@ -87,6 +91,7 @@ export function Hero() {
             animate={{ opacity: 1, scale: 1 }}
             transition={{ duration: 0.8, delay: 0.2 }}
             className="order-1 lg:order-2 flex justify-center lg:justify-end"
+            style={{ willChange: "transform, opacity" }}
           >
             <div className="relative w-[280px] h-[340px] sm:w-[320px] sm:h-[400px] md:w-[380px] md:h-[480px] lg:w-[460px] lg:h-[620px] xl:w-[500px] xl:h-[680px]">
               {/* Decorative frame */}
@@ -166,8 +171,9 @@ export function Hero() {
           <div className="w-5 h-8 rounded-full border-2 border-muted-foreground/30 flex items-start justify-center p-1">
             <motion.div
               animate={{ y: [0, 8, 0] }}
-              transition={{ duration: 1.5, repeat: Infinity, ease: "easeInOut" }}
+              transition={{ duration: 2, repeat: Infinity, ease: "easeInOut" }}
               className="w-1 h-2 rounded-full bg-muted-foreground/50"
+              style={{ willChange: "transform" }}
             />
           </div>
         </motion.div>

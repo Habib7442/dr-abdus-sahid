@@ -214,6 +214,7 @@
   --sidebar-accent-foreground: oklch(92% 0.015 80);
   --sidebar-border: oklch(22% 0.012 60);
   --sidebar-ring: oklch(76% 0.09 65);
+  --animate-accordion-up: accordion-up 0.2s ease-out;
 }
 
 /* ────────────────────────────────────────────────────────────
@@ -513,4 +514,26 @@
 }
 ::-webkit-scrollbar-thumb:hover {
   background: var(--muted-foreground);
+}
+
+/* ── Lenis Smooth Scrolling Overrides ── */
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
+
+.lenis.lenis-scrolling iframe {
+  pointer-events: none;
 }

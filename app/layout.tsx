@@ -40,7 +40,7 @@ export const metadata: Metadata = {
     },
   },
 };
-
+import { SmoothScroll } from "@/components/smooth-scroll";
 
 export default function RootLayout({
   children,
@@ -67,9 +67,11 @@ export default function RootLayout({
           enableSystem
           disableTransitionOnChange
         >
-          <Navbar />
-          <main className="flex-grow">{children}</main>
-          <Footer />
+          <SmoothScroll>
+            <Navbar />
+            <main className="flex-grow">{children}</main>
+            <Footer />
+          </SmoothScroll>
         </ThemeProvider>
       </body>
     </html>

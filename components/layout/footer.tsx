@@ -10,8 +10,8 @@ export function Footer() {
 
   return (
     <footer className="relative bg-background pt-24 pb-12 overflow-hidden border-t border-border/40">
-      {/* ── Background subtle texture ── */}
-      <div className="absolute inset-0 opacity-[0.02] dark:opacity-[0.04] bg-[url('data:image/svg+xml;charset=utf-8,%3Csvg%20viewBox%3D%220%200%20200%20200%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%3Cfilter%20id%3D%22f%22%3E%3CfeTurbulence%20type%3D%22fractalNoise%22%20baseFrequency%3D%220.65%22%20numOctaves%3D%223%22%20stitchTiles%3D%22stitch%22%2F%3E%3C%2Ffilter%3E%3Crect%20width%3D%22100%25%22%20height%3D%22100%25%22%20filter%3D%22url(%23f)%22%2F%3E%3C%2Fsvg%3E')]" aria-hidden="true" />
+      {/* ── Background subtle texture (Performance optimized) ── */}
+      <div className="absolute inset-0 opacity-[0.02] dark:opacity-[0.04] bg-noise pointer-events-none" aria-hidden="true" />
 
       <div className="relative mx-auto max-w-7xl container-px">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 lg:gap-8 mb-20">
